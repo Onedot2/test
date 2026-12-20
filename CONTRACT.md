@@ -1,23 +1,28 @@
-# CONTRACT of the strx cohort
+# CONTRACT of the mathx cohort
 
-## Package strx
+## Package mathx
 
 ### Shared
-- `shout(text: str) -> str` returns text.upper()
-- `whisper(text: str) -> str` returns text.lower()
+- `add(a, b)` returns a + b
+- `mul(a, b)` returns a * b
+- `sub(a, b)` returns a - b
 
-Both are pure functions on str.
+All are pure functions on numbers.
 
 ### Part 1
-- Module `strx/shout.py` exports `shout`
-- Tests in `tests/test_shout.py`: `test_shout_uppercases`, `test_shout_empty`, `test_shout_mixed`
+- Module `mathx/add.py` exports `add`
+- Tests in `tests/test_add.py`: `test_add_integers`, `test_add_floats`, `test_add_negative`
 
 ### Part 2
-- Module `strx/whisper.py` exports `whisper`
-- Tests in `tests/test_whisper.py`: `test_whisper_lowercases`, `test_whisper_empty`, `test_whisper_mixed`
+- Module `mathx/mul.py` exports `mul`
+- Tests in `tests/test_mul.py`: `test_mul_integers`, `test_mul_zero`, `test_mul_floats`
+
+### Part 3
+- Module `mathx/sub.py` exports `sub`
+- Tests in `tests/test_sub.py`: `test_sub_integers`, `test_sub_negative_result`, `test_sub_floats`
 
 ### JOIN
-- `strx/__init__.py` imports `shout` from `strx.shout` and `whisper` from `strx.whisper`
+- `mathx/__init__.py` imports `add` from `mathx.add`, `mul` from `mathx.mul`, and `sub` from `mathx.sub`
 
 ### Notes
 - No test bodies in this file.
