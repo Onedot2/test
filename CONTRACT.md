@@ -6,13 +6,15 @@
 
 Both are pure functions on `str`.
 
-## Part 1 — shout
+## Parts
+
+### Part 1 — shout
 - Module: `strx/shout.py`
 - Export: `shout`
 - Test file: `tests/test_shout.py`
 - Tests: `test_shout_uppercases`, `test_shout_empty`, `test_shout_mixed`
 
-## Part 2 — whisper
+### Part 2 — whisper
 - Module: `strx/whisper.py`
 - Export: `whisper`
 - Test file: `tests/test_whisper.py`
