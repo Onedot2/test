@@ -1,5 +1,7 @@
 # CONTRACT — strx cohort
 
+Cohort: strx
+
 ## Shared names
 - `shout(text: str) -> str` — returns `text.upper()`
 - `whisper(text: str) -> str` — returns `text.lower()`
