@@ -1,21 +1,17 @@
-# CONTRACT of statz statistics package
+# CONTRACT of moneyz package
 
-## part 1: statz/mean.py
-tests: tests/test_mean.py: test_mean_basic, test_mean_edge
-exports: mean
+## part 1: moneyz/add_vat.py
+tests: tests/test_add_vat.py: test_add_vat_basic, test_add_vat_edge
+exports: add_vat
 
-## part 2: statz/median.py
-tests: tests/test_median.py: test_median_basic, test_median_edge
-exports: median
+## part 2: moneyz/round_cents.py
+tests: tests/test_round_cents.py: test_round_cents_basic, test_round_cents_edge
+exports: round_cents
 
-## part 3: statz/mode.py
-tests: tests/test_mode.py: test_mode_basic, test_mode_edge
-exports: mode
+## part 3: moneyz/split_bill.py
+tests: tests/test_split_bill.py: test_split_bill_basic, test_split_bill_edge
+exports: split_bill
 
-## part 4: statz/value_range.py
-tests: tests/test_value_range.py: test_value_range_basic, test_value_range_edge
-exports: value_range
-
-## part 5: statz/__init__.py
+## part 4: moneyz/__init__.py
 tests: tests/test_package.py: test_init_basic, test_init_edge
 exports: init
