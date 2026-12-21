@@ -1,7 +1,7 @@
 # geomz geometry package
 ## part 1: geomz/circle_area.py
-tests: tests/test_circle_area.py: <test names>
-exports: <names>
+tests: tests/test_circle_area.py: test_circle_area_basic, test_circle_area_zero, test_circle_area_negative
+exports: circle_area
 
 ## part 2: geomz/rect_area.py
 tests: tests/test_rect_area.py: <test names>
