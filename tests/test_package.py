@@ -18,3 +18,23 @@ def test_package_calls():
     assert geomz.rect_area(2, 3) == 6
     assert geomz.triangle_area(4, 2) == 4
     assert geomz.distance((0, 0), (3, 4)) == 5
+
+
+def test_init_basic():
+    import convz
+
+    assert set(convz.__all__) == {"c_to_f", "f_to_c", "km_to_miles"}
+    assert callable(convz.c_to_f)
+    assert callable(convz.f_to_c)
+    assert callable(convz.km_to_miles)
+    assert convz.c_to_f(0) == 32
+    assert convz.f_to_c(32) == 0
+    assert abs(convz.km_to_miles(1.609344) - 1.0) < 1e-9
+
+
+def test_init_edge():
+    import convz
+
+    assert convz.c_to_f(-40) == -40
+    assert convz.f_to_c(-40) == -40
+    assert convz.km_to_miles(0) == 0
