@@ -38,3 +38,26 @@ def test_init_edge():
     assert convz.c_to_f(-40) == -40
     assert convz.f_to_c(-40) == -40
     assert convz.km_to_miles(0) == 0
+
+
+def test_init_basic():
+    import statz
+
+    assert set(statz.__all__) == {"mean", "median", "mode", "value_range"}
+    assert callable(statz.mean)
+    assert callable(statz.median)
+    assert callable(statz.mode)
+    assert callable(statz.value_range)
+    assert statz.mean([1, 2, 3]) == 2
+    assert statz.median([1, 2, 3]) == 2
+    assert statz.mode([1, 2, 2, 3]) == 2
+    assert statz.value_range([1, 2, 3]) == 2
+
+
+def test_init_edge():
+    import statz
+
+    assert statz.mean([5]) == 5
+    assert statz.median([5]) == 5
+    assert statz.mode([5]) == 5
+    assert statz.value_range([5]) == 0
