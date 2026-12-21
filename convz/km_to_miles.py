@@ -1,2 +1,2 @@
 def km_to_miles(km: float) -> float:
-    return km * 0.621371
+    return round(km * 0.621371, 6)
