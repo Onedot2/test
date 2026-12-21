@@ -1,16 +1,17 @@
-# geomz contract
-## part 1: geomz/circle_area.py
-tests: tests/test_circle_area.py: test_circle_area_unit, test_circle_area_zero
-exports: circle_area
-## part 2: geomz/rect_area.py
-tests: tests/test_rect_area.py: test_rect_area_basic, test_rect_area_zero
-exports: rect_area
-## part 3: geomz/triangle_area.py
-tests: tests/test_triangle_area.py: test_triangle_area_basic, test_triangle_area_zero
-exports: triangle_area
-## part 4: geomz/distance.py
-tests: tests/test_distance.py: test_distance_basic, test_distance_same_point
-exports: distance
-## part 5: geomz/__init__.py
-tests: tests/test_package.py: test_package_exports, test_package_calls
-exports: circle_area, rect_area, triangle_area, distance
+# CONTRACT of convz temperature and distance conver
+
+## part 1: convz/c_to_f.py
+tests: tests/test_c_to_f.py: test_c_to_f_basic, test_c_to_f_edge
+exports: c_to_f
+
+## part 2: convz/f_to_c.py
+tests: tests/test_f_to_c.py: test_f_to_c_basic, test_f_to_c_edge
+exports: f_to_c
+
+## part 3: convz/km_to_miles.py
+tests: tests/test_km_to_miles.py: test_km_to_miles_basic, test_km_to_miles_edge
+exports: km_to_miles
+
+## part 4: convz/__init__.py
+tests: tests/test_package.py: test_init_basic, test_init_edge
+exports: init
