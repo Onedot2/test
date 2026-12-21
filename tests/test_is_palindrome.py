@@ -19,3 +19,7 @@ def test_is_palindrome_ignores_case():
 
 def test_is_palindrome_ignores_spaces():
     assert is_palindrome("never odd or even") is True
+
+
+def test_is_palindrome_case_and_spaces():
+    assert is_palindrome("A man a plan a canal Panama") is True
