@@ -61,3 +61,23 @@ def test_init_edge():
     assert statz.median([5]) == 5
     assert statz.mode([5]) == 5
     assert statz.value_range([5]) == 0
+
+
+def test_init_basic():
+    import moneyz
+
+    assert set(moneyz.__all__) == {"add_vat", "round_cents", "split_bill"}
+    assert callable(moneyz.add_vat)
+    assert callable(moneyz.round_cents)
+    assert callable(moneyz.split_bill)
+    assert moneyz.add_vat(100, 0.2) == 120
+    assert moneyz.round_cents(1.234) == 1.23
+    assert moneyz.split_bill(10, 2) == [5, 5]
+
+
+def test_init_edge():
+    import moneyz
+
+    assert moneyz.add_vat(0, 0.2) == 0
+    assert moneyz.round_cents(0) == 0
+    assert moneyz.split_bill(0, 2) == [0, 0]
